@@ -17,7 +17,7 @@ Each problem includes its C source code, explanation, test cases and complexity 
 
 ## HackerRank Profile
 
-**Profile URL:** [Add your HackerRank profile URL here]
+**Profile URL:** [[Hackerrank](https://www.hackerrank.com/profile/ugcet2501966)]
 
 ## Problems Solved
 
